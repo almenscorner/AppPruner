@@ -11,7 +11,7 @@ Command‑line tool for managing macOS app uninstallations.
 
 ## NOTE
 
-This is a work in progress, current status is `alpha`.
+This is a work in progress, current status is `beta`.
 
 ## Installation
 
